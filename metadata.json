@@ -1,0 +1,5 @@
+{
+  "name": "SmartScreen AI - Resume Screening Pro",
+  "description": "An AI-powered resume screening application that uses Gemini to intelligently match candidates against job descriptions, extracting skills, calculating similarity scores, and providing hiring recommendations.",
+  "requestFramePermissions": []
+}
